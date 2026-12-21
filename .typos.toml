@@ -2,4 +2,6 @@
 extend-exclude = ["CHANGELOG.md", "*.lock"]
 
 [default.extend-words]
+# jdx/arbitre, the GitHub Actions linter
+arbitre = "arbitre"
 nd = "nd"  # Ordinal suffix, as in 2nd
