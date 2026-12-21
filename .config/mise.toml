@@ -72,14 +72,14 @@ run = ["uvx copier update --skip-answered --answers-file .copier-answers.yaml", 
 [tools."aqua:owenlamont/ryl"]
 version = "0.26.1"
 
+[tools.arbitre]
+version = "3.1.0"
+
 [tools.aube]
 version = "2.10.0"
 
 [tools.hk]
-version = "2.6.0"
-
-[tools.jactionlint]
-version = "2.5.0"
+version = "2.18.0"
 
 [tools.oxfmt]
 version = "0.78.0"

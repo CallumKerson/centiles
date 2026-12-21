@@ -49,7 +49,7 @@ The `centiles` CLI is built with
   [CallumKerson/renovate-config](https://github.com/CallumKerson/renovate-config)
   preset, pinned to a release in `.github/renovate.json`. Put rules only this
   repo needs there too.
-- jactionlint rejects actions not pinned to a commit. Pin new ones with
+- arbitre rejects actions not pinned to a commit. Pin new ones with
   `mise exec pinact@latest -- pinact run`.
 - Tool and dependency versions belong to this repo. The
   [python-template](https://github.com/CallumKerson/python-template) copier
