@@ -85,9 +85,6 @@ version = "2.18.0"
 version = "0.78.0"
 depends = ["aube"]
 
-[tools.pkl]
-version = "0.32.1"
-
 [tools.ruff]
 version = "0.17.0"
 
